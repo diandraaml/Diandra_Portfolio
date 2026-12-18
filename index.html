@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#1a1a1a">
+  <meta name="description" content="Diandra Amelia Hartanto — UI/UX Designer and Product Analyst. Selected projects, experience, and contact.">
+  <title>Diandra Amelia Hartanto — Portfolio</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Compiled Tailwind CSS and custom stylesheet. -->
+  <link rel="stylesheet" href="tailwind.css">
+  <link rel="stylesheet" href="custom.css">
+</head>
+<body class="bg-charcoal text-white antialiased">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="shell navbar flex items-center justify-between" aria-label="Main navigation">
+      <a href="#home" class="wordmark" aria-label="Diandra, home">DIANDRA<span>.</span></a>
+      <button id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation"><span></span><span></span></button>
+      <div id="nav-links" class="nav-links">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <div class="nav-social">
+          <!-- REPLACE: Set the actual LinkedIn URL in script.js CONFIG. -->
+          <a class="icon-button linkedin-link" href="#contact" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 8.9h3.2V19H5zM6.6 4a1.85 1.85 0 1 1 0 3.7 1.85 1.85 0 0 1 0-3.7zM10.2 8.9h3.1v1.4h.1c.4-.8 1.5-1.7 3.1-1.7 3.3 0 3.9 2.2 3.9 5V19h-3.2v-4.8c0-1.2 0-2.7-1.7-2.7s-2 1.3-2 2.6V19h-3.2z"/></svg>
+          </a>
+          <a class="icon-button" href="mailto:diandraaml@student.ub.ac.id" aria-label="Send email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="m3 6 9 7 9-7"/></svg>
+          </a>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main id="main">
+    <!-- HERO -->
+    <section id="home" class="shell hero grid md:grid-cols-2">
+      <div class="hero-content reveal">
+        <p class="eyebrow">HI, I'M DIANDRA AMELIA HARTANTO</p>
+        <h1>UI/UX DESIGNER<br class="desktop-break"> <span>&amp; PRODUCT</span><br class="desktop-break"> <span>ANALYST.</span></h1>
+        <p class="hero-copy">Information Systems undergraduate at Brawijaya University (GPA 3.82/4.00). I craft intuitive mobile experiences and turn complex data into actionable business insights.</p>
+        <div class="hero-actions flex flex-wrap items-center">
+          <a class="outline-button" href="#projects">VIEW MY PROJECTS</a>
+          <!-- REPLACE: Set the actual CV file or URL in script.js CONFIG. -->
+          <button type="button" id="cv-link" class="text-button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3v13m-5-5 5 5 5-5M4 18v3h16v-3"/></svg> Download CV</button>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <!-- REPLACE: Set CONFIG.profile in script.js to your professional portrait. -->
+        <div class="portrait-frame">
+          <img id="profile-image" src="assets/profile-placeholder.webp" alt="Placeholder for Diandra's professional profile photo">
+          <div class="portrait-label"><span>DIANDRA AMELIA HARTANTO</span><small>Malang, Indonesia</small></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PROJECTS -->
+    <section id="projects" class="shell section">
+      <div class="section-head reveal">
+        <div><p class="eyebrow">SELECTED WORK</p><h2>Featured projects<span>.</span></h2></div>
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button class="filter active" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter" data-filter="uiux" aria-pressed="false">UI/UX</button>
+          <button class="filter" data-filter="app" aria-pressed="false">App Development</button>
+          <button class="filter" data-filter="data" aria-pressed="false">Data &amp; Analysis</button>
+        </div>
+      </div>
+      <div class="project-grid grid md:grid-cols-2">
+        <article class="project-card reveal" data-category="uiux">
+          <div class="project-image mobile-cover">
+            <img id="kelilink-image" src="assets/kelilink.webp" alt="Kelilink mobile app design mockups" loading="lazy">
+          </div>
+          <div class="project-body">
+            <div class="project-meta"><span>UI/UX Design</span><span>Mobile Product</span></div>
+            <h3>Kelilink</h3>
+            <p class="project-subtitle">Mobile Culinary Vendor &amp; Customer Platform</p>
+            <p>A mobile experience designed to connect roaming food vendors with nearby customers through real-time location discovery, while helping vendors record sales and monitor business performance.</p>
+            <ul class="tags"><li>User Research</li><li>Real-time Location</li><li>Sales Tracking</li><li>UI/UX Design</li></ul>
+            <button type="button" class="outline-button small" data-project="kelilink">View Case Study</button>
+          </div>
+        </article>
+        <article class="project-card reveal" data-category="uiux">
+          <div class="project-image mobile-cover">
+            <img id="geotera-image" src="assets/geotera.webp" alt="GeoTera mobile app design mockups" loading="lazy">
+          </div>
+          <div class="project-body">
+            <div class="project-meta"><span>UI/UX Design</span><span>Mobile Product</span></div>
+            <h3>GeoTera</h3>
+            <p class="project-subtitle">AI-Powered Geothermal Access for Farmers</p>
+            <p>A UI/UX concept helping farmers explore geothermal energy potential, assess feasibility using AI, and connect with potential partners to access geothermal energy collectively.</p>
+            <ul class="tags"><li>Design Thinking</li><li>AI Feasibility</li><li>Geothermal Mapping</li><li>Partner Matching</li></ul>
+            <button type="button" class="outline-button small" data-project="geotera">View Case Study</button>
+          </div>
+        </article>
+        <article class="project-card reveal" data-category="app">
+          <div class="project-image mobile-cover">
+            <!-- REPLACE: Upload actual mobile UI screenshot; change CONFIG.akseskitaImage in script.js. -->
+            <img id="akseskita-image" src="assets/akseskita-placeholder.webp" alt="Illustrative AksesKita mobile UI mockup placeholder" loading="lazy">
+          </div>
+          <div class="project-body">
+            <div class="project-meta"><span>Mobile App Development</span><span>Feb – Jul 2026</span></div>
+            <h3>AksesKita</h3>
+            <p class="project-subtitle">Inclusive Accessibility Mobile Application</p>
+            <p>An Android application built with Kotlin and Supabase to help people with disabilities discover accessible public places, share reviews, and connect with inclusive communities.</p>
+            <ul class="tags"><li>Kotlin</li><li>Jetpack Compose</li><li>Supabase</li><li>Accessibility</li></ul>
+            <button type="button" class="outline-button small" data-project="akseskita">View Details</button>
+          </div>
+        </article>
+        <article class="project-card reveal" data-category="data">
+          <div class="project-image dashboard-cover">
+            <!-- REPLACE: Upload actual Power BI screenshot; change CONFIG.dashboardImage in script.js. -->
+            <img id="dashboard-image" src="assets/dashboard-placeholder.webp" alt="Illustrative Superstore retail dashboard placeholder" loading="lazy">
+          </div>
+          <div class="project-body">
+            <div class="project-meta"><span>Data &amp; Business Analysis</span><span>Power BI</span></div>
+            <h3>Sales Performance Dashboard</h3>
+            <p class="project-subtitle">Superstore Retail</p>
+            <p>Interactive retail sales dashboard tracking core business KPIs — Total Sales ($733.22K), Net Profit ($93.44K), Net Profit Margin (12.74%), and Revenue Growth Rate (20.36%) against annual targets.</p>
+            <ul class="tags"><li>Multi-dimensional Filters</li><li>Actual vs. Predicted Sales</li><li>Sales Forecasting</li><li>Automated Margin Alerts</li></ul>
+            <button type="button" class="outline-button small" data-project="dashboard">View Details</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section class="shell section achievements" id="achievements">
+      <div class="section-head reveal"><div><p class="eyebrow">RECOGNITION</p><h2>Achievements<span>.</span></h2></div></div>
+      <div class="achievement-grid grid md:grid-cols-2">
+        <article class="award-card reveal"><div class="award-rank">5<sup>th</sup><small>PLACE</small></div><div><h3>HOLOGY 2026</h3><p>HOLOX UI/UX Competition</p><span>Brawijaya University</span></div></article>
+        <article class="award-card reveal"><div class="award-rank">3<sup>rd</sup><small>PLACE</small></div><div><h3>INFOVEST</h3><p>UI/UX Competition</p><span>Universitas PGRI Madiun (UNIPMA)</span></div></article>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="shell section">
+      <div class="section-head reveal"><div><p class="eyebrow">LEADERSHIP &amp; COLLABORATION</p><h2>Organisational experience<span>.</span></h2></div></div>
+      <div class="timeline">
+        <article class="timeline-item reveal">
+          <div class="timeline-date">Feb 2026 – Dec 2026</div><div class="timeline-content"><h3>Head of Entrepreneurship Department</h3><p class="organization">KBMDSI FILKOM UB</p><ul><li>Led and mentored 11 staff members to execute 4 core departmental work programs.</li><li>Served as the primary communication bridge between executive leadership and staff while leading regular meetings.</li><li>Conducted business analysis for merchandise initiatives to support revenue generation and operational sustainability.</li><li>Resolved operational bottlenecks across work programs to ensure timely delivery.</li></ul></div>
+        </article>
+        <article class="timeline-item reveal">
+          <div class="timeline-date">Mar 2026 – Oct 2026</div><div class="timeline-content"><h3>Steering Committee</h3><p class="organization">TECHPRENEUR x ISF</p><ul><li>Oversaw overall execution of the collaborative event between TECHPRENEUR and Eduact Creative Hub.</li><li>Acted as main liaison between both organizations to align expectations and resolve cross-team issues.</li><li>Negotiated and finalized the Memorandum of Understanding (MoU) alongside Eduact Creative Hub’s Project Manager.</li></ul></div>
+        </article>
+        <article class="timeline-item reveal">
+          <div class="timeline-date" aria-hidden="true"></div><div class="timeline-content"><h3>Head of Event Division</h3><p class="organization">TECHPRENEUR</p><ul><li>Directed and delegated tasks to 9 staff members throughout event preparation.</li><li>Conceptualized end-to-end event rundown and detailed competition mechanics.</li><li>Sourced and secured competition judges, managing external communications and briefings.</li><li>Led real-time on-site coordination to maintain schedule accuracy and resolve logistical issues.</li></ul></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ABOUT & SKILLS -->
+    <section id="about" class="shell section">
+      <div class="section-head reveal"><div><p class="eyebrow">BACKGROUND &amp; EXPERTISE</p><h2>About me<span>.</span></h2></div></div>
+      <div class="about-grid grid">
+        <div class="about-left reveal">
+          <p class="about-copy">I’m an Information Systems student with a focus on the intersection of human-centered design and data-driven product decisions. I enjoy creating experiences that are intuitive, inclusive, and informed by meaningful insights.</p>
+          <div class="education-card"><p class="eyebrow">EDUCATION</p><h3>Brawijaya University</h3><p>Bachelor of Information Systems<br>Faculty of Computer Science</p><div class="education-meta"><span>Aug 2024 – Present</span><strong>GPA 3.82 / 4.00</strong></div></div>
+          <div class="language"><h3>Languages</h3><p>Indonesian <span>(Native)</span> · English <span>(Basic / Intermediate)</span></p></div>
+        </div>
+        <div class="skills reveal">
+          <h3>Skills &amp; tools</h3>
+          <div class="skill-group"><h4>UI/UX</h4><ul class="tags"><li>UI Design</li><li>UX Design</li><li>User-Centered Design</li><li>Wireframing</li><li>Prototyping</li><li>Figma</li></ul></div>
+          <div class="skill-group"><h4>Data &amp; Analysis</h4><ul class="tags"><li>SQL</li><li>Power BI Desktop</li><li>Microsoft Excel / Spreadsheet</li><li>Business Analysis</li><li>Dashboard Design</li></ul></div>
+          <div class="skill-group"><h4>Soft Skills</h4><ul class="tags"><li>Team Leadership</li><li>Project Coordination</li><li>Communication</li><li>Problem Solving</li></ul></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact-section">
+      <div class="shell contact-grid reveal"><div><p class="eyebrow">GET IN TOUCH</p><h2>Let's work<br>together<span>.</span></h2><p>Open to collaboration and MBKM internship opportunities in UI/UX, product, and data analysis.</p></div><div class="contact-links"><a class="email-address" href="mailto:diandraaml@student.ub.ac.id">diandraaml@student.ub.ac.id</a><button class="outline-button small" id="copy-email" type="button">Copy Email</button><a class="linkedin-link text-button" href="#contact">LinkedIn</a><p class="location">Malang, East Java, Indonesia</p></div></div>
+    </section>
+  </main>
+  <footer class="shell footer"><p>© 2026 Diandra Amelia Hartanto.</p><a href="#home">Back to top</a></footer>
+  <dialog id="project-modal" aria-labelledby="modal-title"><div class="modal-inner"><button class="close-modal" id="close-modal" aria-label="Close project details" type="button">×</button><div id="modal-content"></div></div></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="script.js"></script>
+</body>
+</html>
